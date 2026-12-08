@@ -49,6 +49,9 @@
 <http://purl.org/dc/terms/title>
         skos:prefLabel  "title" .
 
+<https://orcid.org/0000-0001-6378-2618>
+        skos:prefLabel  "Steffen Rörtgen" .
+
 <https://w3id.org/schulart/RP_0000000>
         a               skos:ConceptScheme ;
         <http://purl.org/dc/terms/created>
@@ -59,5 +62,7 @@
                 <https://creativecommons.org/licenses/by/4.0/> ;
         skos:prefLabel  "Schularten (Rheinland-Pfalz)"@de .
 
-<https://orcid.org/0000-0001-6378-2618>
-        skos:prefLabel  "Steffen Rörtgen" .
+<https://w3id.org/schulart/RP_0000005>
+        a                  skos:Concept ;
+        skos:prefLabel     "Berufsbildende Schule"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/RP_0000000> .

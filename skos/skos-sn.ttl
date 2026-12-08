@@ -1,6 +1,33 @@
 @prefix owl:   <http://www.w3.org/2002/07/owl#> .
 @prefix skos:  <http://www.w3.org/2004/02/skos/core#> .
 
+<https://w3id.org/schulart/SN_0000011>
+        a                  skos:Concept ;
+        skos:exactMatch    <https://w3id.org/schulart/SN_0000011> ;
+        skos:prefLabel     "Fachoberschule"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
+
+<http://purl.org/dc/terms/description>
+        skos:prefLabel  "description" .
+
+<https://w3id.org/schulart/SN_0000001>
+        a                  skos:Concept ;
+        skos:exactMatch    <https://w3id.org/kim/schularten/s02> ;
+        skos:prefLabel     "Grundschule"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
+
+<https://w3id.org/schulart/SN_0000007>
+        a                  skos:Concept ;
+        skos:exactMatch    <https://w3id.org/schulart/SN_0000007> ;
+        skos:prefLabel     "Förderschule"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
+
+<https://w3id.org/schulart/SN_0000010>
+        a                  skos:Concept ;
+        skos:exactMatch    <https://w3id.org/schulart/SN_0000010> ;
+        skos:prefLabel     "Berufsfachschule"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
+
 <https://w3id.org/schulart/SN_0000000>
         a               skos:ConceptScheme ;
         <http://purl.org/dc/terms/created>
@@ -11,28 +38,9 @@
                 <https://creativecommons.org/licenses/by/4.0/> ;
         skos:prefLabel  "Schularten (Sachsen)"@de .
 
-<https://w3id.org/schulart/SN_0000005>
+<https://w3id.org/schulart/SN_0000006>
         a                  skos:Concept ;
-        skos:exactMatch    <https://w3id.org/kim/schularten/s08> ;
-        skos:prefLabel     "Gymnasium"@de ;
-        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
-
-<https://w3id.org/schulart/SN_0000003>
-        a                  skos:Concept ;
-        skos:exactMatch    <https://w3id.org/kim/schularten/s07> ;
-        skos:prefLabel     "Oberschule"@de ;
-        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
-
-<https://orcid.org/0000-0001-7192-7143>
-        skos:prefLabel  "Jörg Waitelonis" .
-
-<http://purl.org/dc/terms/license>
-        skos:prefLabel  "license" .
-
-<https://w3id.org/schulart/SN_0000001>
-        a                  skos:Concept ;
-        skos:exactMatch    <https://w3id.org/kim/schularten/s02> ;
-        skos:prefLabel     "Grundschule"@de ;
+        skos:prefLabel     "Klinik- und Krankenhausschule"@de ;
         skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
 
 <https://w3id.org/schulart/sa.owl>
@@ -47,13 +55,14 @@
         <http://purl.org/dc/terms/title>
                 "Schulart Ontology" .
 
-<https://w3id.org/schulart/SN_0000006>
-        a                  skos:Concept ;
-        skos:prefLabel     "Klinik- und Krankenhausschule"@de ;
-        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
+<https://orcid.org/0000-0001-6378-2618>
+        skos:prefLabel  "Steffen Rörtgen" .
 
-<http://purl.org/dc/terms/description>
-        skos:prefLabel  "description" .
+<https://w3id.org/schulart/SN_0000005>
+        a                  skos:Concept ;
+        skos:exactMatch    <https://w3id.org/kim/schularten/s08> ;
+        skos:prefLabel     "Gymnasium"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
 
 <https://w3id.org/schulart/SN_0000004>
         a                  skos:Concept ;
@@ -61,8 +70,31 @@
         skos:prefLabel     "Oberschule+"@de ;
         skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
 
+<http://purl.org/dc/terms/license>
+        skos:prefLabel  "license" .
+
 <http://purl.org/dc/terms/title>
         skos:prefLabel  "title" .
+
+<https://w3id.org/schulart/SN_0000003>
+        a                  skos:Concept ;
+        skos:exactMatch    <https://w3id.org/kim/schularten/s07> ;
+        skos:prefLabel     "Oberschule"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
+
+<https://w3id.org/schulart/SN_0000009>
+        a                  skos:Concept ;
+        skos:exactMatch    <https://w3id.org/schulart/SN_0000009> ;
+        skos:prefLabel     "Berufsschule"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
+
+<https://orcid.org/0000-0001-7192-7143>
+        skos:prefLabel  "Jörg Waitelonis" .
+
+<https://w3id.org/schulart/SN_0000012>
+        a                  skos:Concept ;
+        skos:prefLabel     "Fachschule"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
 
 <https://w3id.org/schulart/SN_0000002>
         a                  skos:Concept ;
@@ -70,5 +102,8 @@
         skos:prefLabel     "Gemeinschaftsschule"@de ;
         skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
 
-<https://orcid.org/0000-0001-6378-2618>
-        skos:prefLabel  "Steffen Rörtgen" .
+<https://w3id.org/schulart/SN_0000008>
+        a                  skos:Concept ;
+        skos:exactMatch    <https://w3id.org/schulart/SN_0000008> ;
+        skos:prefLabel     "Berufliches Gymnasium"@de ;
+        skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
