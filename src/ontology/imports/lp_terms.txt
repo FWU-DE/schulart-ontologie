@@ -6,7 +6,9 @@ https://w3id.org/lehrplan/ontology/LP_0000833 # hat Bildungsgangniveau
 
 https://w3id.org/lehrplan/ontology/LP_0000009 # Jahrgangsstufe
 https://w3id.org/lehrplan/ontology/LP_0000111 # Schulart
-
+https://w3id.org/lehrplan/ontology/LP_0030267 #    Allgemeinbildende Schulart
+https://w3id.org/lehrplan/ontology/LP_0030319 #    Berufsbildende Schulart
+https://w3id.org/lehrplan/ontology/LP_0030320 #    Förderschulart
 
 https://w3id.org/lehrplan/ontology/LP_0000028	  # Bildungsgangniveau (LP:0000028)
 https://w3id.org/lehrplan/ontology/LP_0000069	  # 	Gymnasialniveau Sek I (LP:0000069)

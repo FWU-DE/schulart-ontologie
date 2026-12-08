@@ -12,9 +12,9 @@
 @base <https://w3id.org/schulart/> .
 
 <https://w3id.org/schulart/> rdf:type owl:Ontology ;
-                              owl:versionIRI <https://w3id.org/schulart/1.0.0> ;
-                              dcterms:bibliographicCitation "Types of German Schools Ontology. Version 1.0.0, https://w3id.org/schulart/" ;
-                              dcterms:created "2026-01-26" ;
+                              owl:versionIRI <https://w3id.org/schulart/1.0.2> ;
+                              dcterms:bibliographicCitation "Types of German Schools Ontology. Version 1.0.2, https://w3id.org/schulart/" ;
+                              dcterms:created "2026-12-08" ;
                               dcterms:creator <https://orcid.org/0000-0001-6378-2618> ,
                                               <https://orcid.org/0000-0001-7192-7143> ,
                                               "Almut Steinlein" ,
@@ -26,7 +26,8 @@
                               dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
                               dcterms:title "Schulart Ontology" ;
                               doap:repository <https://github.com/FWU-DE/schulart-ontologie> ;
-                              owl:versionInfo "1.0.0" .
+                              owl:priorVersion <https://w3id.org/schulart/> ;
+                              owl:versionInfo "2026-12-08" .
 
 #################################################################
 #    Annotation properties
@@ -171,62 +172,62 @@ skos:ConceptScheme rdf:type owl:Class ;
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000009
 ontology:LP_0000009 rdf:type owl:Class ;
-                    rdfs:comment """A \"Jahrgangsstufe\" is an \"Information Content Entity\".
+                    rdfs:label "Jahrgangsstufe"@de ,
+                               "class level"@en ;
+                    rdfs:seeAlso <https://de.wikipedia.org/wiki/Jahrgangsstufe> ;
+                    skos:altLabel "Klassenstufe"@de ;
+                    skos:definition """A \"Jahrgangsstufe\" is an \"Information Content Entity\".
 It encompasses all classes and courses in which learners progress together through a specific stage of their educational journey.
 A \"Jahrgangsstufe\" refers to a systematic grouping of learners and indicates the phase of their educational path, defining the competencies and learning content intended for them.
 Upon completion of a school year, learners transition to the next \"Jahrgangsstufe\".
 In curricula, the \"Jahrgangsstufe\" serves as an organizational element that structures teaching content in an age-appropriate manner.
 Depending on the type of school and the federal state, \"Jahrgangsstufen\" may be referred to differently (e.g., \"Klassenstufen\") or grouped together, such as in the form of double year groups."""@en ,
-                                 """Eine “Jahrgangsstufe” ist eine “Informationseinheit”.
+                                    """Eine “Jahrgangsstufe” ist eine “Informationseinheit”.
 Sie umfasst die Gesamtheit der Klassen und Kurse, in denen Lernende gemeinsam einen bestimmten Abschnitt ihrer schulischen Laufbahn durchlaufen.
 Eine Jahrgangsstufe bezeichnet eine systematische Einteilung der Lernenden und gibt an, in welcher Phase ihres Bildungswegs sie sich befinden und legt die für sie vorgesehenen Kompetenzen und Lerninhalte fest. Nach Abschluss eines Schuljahres erfolgt der Übergang in die nächste Jahrgangsstufe.
-In den Lehrplänen dient die Jahrgangsstufe als organisatorisches Element, das den Unterrichtsinhalt altersgerecht strukturiert. Je nach Schulart und Bundesland können Jahrgangsstufen unterschiedlich benannt werden, wie zum Beispiel “Klassenstufen”, oder zusammengefasst werden, beispielsweise in Form von Doppeljahrgangsstufen."""@de ;
-                    rdfs:label "Jahrgangsstufe"@de ,
-                               "class level"@en ;
-                    rdfs:seeAlso <https://de.wikipedia.org/wiki/Jahrgangsstufe> ;
-                    skos:altLabel "Klassenstufe"@de .
+In den Lehrplänen dient die Jahrgangsstufe als organisatorisches Element, das den Unterrichtsinhalt altersgerecht strukturiert. Je nach Schulart und Bundesland können Jahrgangsstufen unterschiedlich benannt werden, wie zum Beispiel “Klassenstufen”, oder zusammengefasst werden, beispielsweise in Form von Doppeljahrgangsstufen."""@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000028
 ontology:LP_0000028 rdf:type owl:Class ;
-                    rdfs:comment """Das “Bildungsgangniveau” ist ein “Niveau”, das die Anforderungen innerhalb eines “Bildungsgangs” beschreibt und dabei den Unterschied in den Leistungsniveaus zwischen verschiedenen Bildungsgängen kennzeichnet.
+                    rdfs:label "Bildungsgangniveau"@de ,
+                               "educational track level"@en ;
+                    skos:definition """Das “Bildungsgangniveau” ist ein “Niveau”, das die Anforderungen innerhalb eines “Bildungsgangs” beschreibt und dabei den Unterschied in den Leistungsniveaus zwischen verschiedenen Bildungsgängen kennzeichnet.
 Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden. 
 In der Ontologie wird unterschieden zwischen dem “Hauptschulniveau”, dem “Realschulniveau”, dem “Gymnasialniveau Sek I” und dem “Gymnasialniveau Sek II”.
 Diese entsprechen den grundlegenden, mittleren und erweiterten Anforderungen, die in einigen Lehrplänen der Sekundarstufe I zur Kategorisierung von Kompetenzspezifikationen verwendet werden.
 Während das „Fachniveau Sek II“ die spezifischen Anforderungen in einem einzelnen Fach innerhalb des Gymnasialen Bildungsganges der Sekundarstufe II beschreibt, bezieht sich das „Bildungsgangniveau“ auf das Niveau eines gesamten Bildungsgangs, der auf einen bestimmten Abschluss abzielt."""@de ,
-                                 """The \"Bildungsgangniveau\" is a \"Niveau\" that describes the requirements within an \"Bildungsgang\" and characterizes the differences in performance levels between various educational tracks.
+                                    """The \"Bildungsgangniveau\" is a \"Niveau\" that describes the requirements within an \"Bildungsgang\" and characterizes the differences in performance levels between various educational tracks.
 It describes the depth and level of demand with which learning content and competencies are addressed within this educational track.
 In the ontology, a distinction is made between \"Hauptschulniveau\", \"Realschulniveau\", \"Gymnasialniveau Sek I\", and \"Gymnasialniveau Sek II\".
 These correspond to the basic, intermediate, and advanced requirements used in some lower secondary curricula to categorize competences.
-While the \"Fachniveau Sek II\" describes the specific requirements in a single subject within the upper secondary level of the Gymnasium track, the \"Bildungsgangniveau\" refers to the level of an entire educational track aimed at a specific qualification."""@en ;
-                    rdfs:label "Bildungsgangniveau"@de ,
-                               "educational track level"@en .
+While the \"Fachniveau Sek II\" describes the specific requirements in a single subject within the upper secondary level of the Gymnasium track, the \"Bildungsgangniveau\" refers to the level of an entire educational track aimed at a specific qualification."""@en .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000069
 ontology:LP_0000069 rdf:type owl:Class ;
                     rdfs:subClassOf ontology:LP_0000028 ;
-                    rdfs:comment """Das \"Gymnasialniveau Sek I” ist ein “Bildungsgangniveau”, welches das Niveau des \"gymnasialen Bildungsgangs\" im Sekundarbereich I beschreibt und somit meistens die Jahrgangsstufen 5-10 umfasst.
+                    rdfs:label "Gymnasialniveau Sek I"@de ;
+                    skos:definition """Das \"Gymnasialniveau Sek I” ist ein “Bildungsgangniveau”, welches das Niveau des \"gymnasialen Bildungsgangs\" im Sekundarbereich I beschreibt und somit meistens die Jahrgangsstufen 5-10 umfasst.
 Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."""@de ,
-                                 """The \"Gymnasialniveau Sek I\" is a \"Bildungsgangniveau\" that describes the level of the “Gymnasialer Bildungsgang” in lower secondary education, usually covering grades 5 to 10.
-It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."""@en ;
-                    rdfs:label "Gymnasialniveau Sek I"@de .
+                                    """The \"Gymnasialniveau Sek I\" is a \"Bildungsgangniveau\" that describes the level of the “Gymnasialer Bildungsgang” in lower secondary education, usually covering grades 5 to 10.
+It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."""@en .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000111
 ontology:LP_0000111 rdf:type owl:Class ;
-                    rdfs:comment """A \"Schulart\" is a “information content entity”.
-It is a form of school characterized by specific features that define its organizational structure, pedagogical orientation, duration of the educational stage, and the intended school-leaving qualifications.
-Depending on the education system and the federal state, it may include different names and concepts such as Grundschule, Gymnasium, Realschule, Hauptschule, Gesamtschule, vocational school (\"Berufsschule\"), or special needs school (\"Förderschule\").
-In everyday language, \"Schulart\" and \"Schulform\" are often used synonymously."""@en ,
-                                 """Eine “Schulart” ist eine “Informationseinheit”.
-Sie beschreibt eine durch bestimmte Merkmale gekennzeichnete Form der Schule, die deren organisatorische Struktur, pädagogische Ausrichtung, die Dauer des Bildungsgangabschnitts sowie die angestrebten Schulabschlüsse festlegt. Sie kann je nach Bildungssystem und Bundesland unterschiedliche Bezeichnungen und Konzepte umfassen, wie Grundschule, Gymnasium, Realschule, Hauptschule, Gesamtschule, Berufsschule oder Förderschule.
-Im allgemeinen Sprachgebrauch werden “Schulart” und \"Schulform\" synonym verwendet."""@de ;
                     rdfs:label "Schulart"@de ,
                                "school type"@en ,
                                "type of school"@en ;
                     skos:altLabel "Schulform"@de ,
                                   "Schultyp"@de ;
+                    skos:definition """A \"Schulart\" is a “information content entity”.
+It is a form of school characterized by specific features that define its organizational structure, pedagogical orientation, duration of the educational stage, and the intended school-leaving qualifications.
+Depending on the education system and the federal state, it may include different names and concepts such as Grundschule, Gymnasium, Realschule, Hauptschule, Gesamtschule, vocational school (\"Berufsschule\"), or special needs school (\"Förderschule\").
+In everyday language, \"Schulart\" and \"Schulform\" are often used synonymously."""@en ,
+                                    """Eine “Schulart” ist eine “Informationseinheit”.
+Sie beschreibt eine durch bestimmte Merkmale gekennzeichnete Form der Schule, die deren organisatorische Struktur, pädagogische Ausrichtung, die Dauer des Bildungsgangabschnitts sowie die angestrebten Schulabschlüsse festlegt. Sie kann je nach Bildungssystem und Bundesland unterschiedliche Bezeichnungen und Konzepte umfassen, wie Grundschule, Gymnasium, Realschule, Hauptschule, Gesamtschule, Berufsschule oder Förderschule.
+Im allgemeinen Sprachgebrauch werden “Schulart” und \"Schulform\" synonym verwendet."""@de ;
                     skos:example """Die Schulform einer Schule kann sich ändern. Deshalb werden die Schulformen als \"Kategorie\" der Funktionen einer Schule definiert. So  ist es möglich, dass einer konkreten Schule mehrere Schulformen zugeordnet werden können, und sodass jede Schulform an einen Zeitpunkt geknüpft werden kann.
 
 https://www.echo-online.de/lokales/kreis-gross-gerau/landkreis-gross-gerau/aenderung-der-schulform-war-ueberfaellig-4054079
@@ -256,16 +257,16 @@ Bsp:
 ###  https://w3id.org/lehrplan/ontology/LP_0000572
 ontology:LP_0000572 rdf:type owl:Class ;
                     rdfs:subClassOf ontology:LP_0000028 ;
-                    rdfs:comment "Ein Lehrplanelement von Berlin mit dem ein zu erreichender Abschluss in Verbindung mit den Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüfung zu Niveaustufe und Jahrgangsstufe."@de ,
-                                 "Ein Lehrplanelement von Berlin/Brandenburg mit dem ein zu erreichender Abschluss in Verbindung mit den Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüfung zu Niveaustufe und Jahrgangsstufe."@de ;
-                    rdfs:label "Bildungsgangniveau (BE)"@de .
+                    rdfs:label "Bildungsgangniveau (BE)"@de ;
+                    skos:definition "Ein Lehrplanelement von Berlin mit dem ein zu erreichender Abschluss in Verbindung mit den Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüfung zu Niveaustufe und Jahrgangsstufe."@de ,
+                                    "Ein Lehrplanelement von Berlin/Brandenburg mit dem ein zu erreichender Abschluss in Verbindung mit den Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüfung zu Niveaustufe und Jahrgangsstufe."@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000573
 ontology:LP_0000573 rdf:type owl:Class ;
                     rdfs:subClassOf ontology:LP_0000572 ;
-                    rdfs:comment "Abschluss Niveau, das zum berufsorientierenden Abschluss befähigt."@de ;
-                    rdfs:label "BOA Niveau"@de .
+                    rdfs:label "BOA Niveau"@de ;
+                    skos:definition "Abschluss Niveau, das zum berufsorientierenden Abschluss befähigt."@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000574
@@ -279,8 +280,8 @@ ontology:LP_0000574 rdf:type owl:Class ;
                                                          ) ;
                                       rdf:type owl:Class
                                     ] ;
-                    rdfs:comment "Abschluss Niveau, das zur Berufsbildungsreife befähigt."@de ;
-                    rdfs:label "BBR Niveau"@de .
+                    rdfs:label "BBR Niveau"@de ;
+                    skos:definition "Abschluss Niveau, das zur Berufsbildungsreife befähigt."@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000575
@@ -294,8 +295,8 @@ ontology:LP_0000575 rdf:type owl:Class ;
                                                          ) ;
                                       rdf:type owl:Class
                                     ] ;
-                    rdfs:comment "Abschluss Niveau, dass zur erweiterten Berufsbildungsreife befähigt"@de ;
-                    rdfs:label "EBBR Niveau"@de .
+                    rdfs:label "EBBR Niveau"@de ;
+                    skos:definition "Abschluss Niveau, dass zur erweiterten Berufsbildungsreife befähigt"@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000576
@@ -309,8 +310,8 @@ ontology:LP_0000576 rdf:type owl:Class ;
                                                          ) ;
                                       rdf:type owl:Class
                                     ] ;
-                    rdfs:comment "Abschluss Niveau, das zum mittlereren Schulabschluss befähigt."@de ;
-                    rdfs:label "MSA Niveau"@de .
+                    rdfs:label "MSA Niveau"@de ;
+                    skos:definition "Abschluss Niveau, das zum mittlereren Schulabschluss befähigt."@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000577
@@ -324,39 +325,39 @@ ontology:LP_0000577 rdf:type owl:Class ;
                                                          ) ;
                                       rdf:type owl:Class
                                     ] ;
-                    rdfs:comment "Abschluss Niveau, das zum Übergang in die 2-jährige Qualifikationsphase (Abitur) befähigt."@de ;
-                    rdfs:label "Gymnasialniveau Sek I (BE)"@de .
+                    rdfs:label "Gymnasialniveau Sek I (BE)"@de ;
+                    skos:definition "Abschluss Niveau, das zum Übergang in die 2-jährige Qualifikationsphase (Abitur) befähigt."@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000832
 ontology:LP_0000832 rdf:type owl:Class ;
                     rdfs:subClassOf ontology:LP_0000028 ;
-                    rdfs:comment """Das “Realschulniveu” ist ein “Bildungsgangniveau”, welches das Niveau des
+                    rdfs:label "Realschulniveau"@de ;
+                    skos:definition """Das “Realschulniveu” ist ein “Bildungsgangniveau”, welches das Niveau des
 \"Realschulbildungsgangs\" beschreibt. 
 Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."""@de ,
-                                 """The \"Realschulniveau\" is a \"Bildungsgangniveau\" that describes the level of the “Realschulbildungsgang”.
-It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."""@en ;
-                    rdfs:label "Realschulniveau"@de .
+                                    """The \"Realschulniveau\" is a \"Bildungsgangniveau\" that describes the level of the “Realschulbildungsgang”.
+It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."""@en .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000834
 ontology:LP_0000834 rdf:type owl:Class ;
                     rdfs:subClassOf ontology:LP_0000028 ;
-                    rdfs:comment """Das “Hauptschulniveu” ist ein “Bildungsgangniveau”, welches das Niveau des \"Hauptschulbildungsgangs\" beschreibt. 
+                    rdfs:label "Hauptschulniveau"@de ;
+                    skos:definition """Das “Hauptschulniveu” ist ein “Bildungsgangniveau”, welches das Niveau des \"Hauptschulbildungsgangs\" beschreibt. 
 Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."""@de ,
-                                 """The \"Hauptschulniveau\" is a \"Bildungsgangniveau\" that describes the level of the “Hauptschulbildungsgang”.
-It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."""@en ;
-                    rdfs:label "Hauptschulniveau"@de .
+                                    """The \"Hauptschulniveau\" is a \"Bildungsgangniveau\" that describes the level of the “Hauptschulbildungsgang”.
+It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."""@en .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000835
 ontology:LP_0000835 rdf:type owl:Class ;
                     rdfs:subClassOf ontology:LP_0000028 ;
-                    rdfs:comment """Das “Gymnasialniveau Sek II” ist ein “Bildungsgangniveau”, welches das Niveau des \"gymnasialen Bildungsgangs\" im Sekundarbereich II beschreibt und somit meistens die Jahrgangsstufen 11-13 umfasst.
+                    rdfs:label "Gymnasialniveau Sek II"@de ;
+                    skos:definition """Das “Gymnasialniveau Sek II” ist ein “Bildungsgangniveau”, welches das Niveau des \"gymnasialen Bildungsgangs\" im Sekundarbereich II beschreibt und somit meistens die Jahrgangsstufen 11-13 umfasst.
 Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."""@de ,
-                                 """The \"Gymnasialniveau Sek II\" is a \"Bildungsgangniveau\" that describes the level of the “Gymnasialer Bildungsgangs” in upper secondary education, usually covering grades 11 to 13.
-It describes the depth and level of demand with which learning content and competencies are addressed within this educational track.""" ;
-                    rdfs:label "Gymnasialniveau Sek II"@de .
+                                    """The \"Gymnasialniveau Sek II\" is a \"Bildungsgangniveau\" that describes the level of the “Gymnasialer Bildungsgangs” in upper secondary education, usually covering grades 11 to 13.
+It describes the depth and level of demand with which learning content and competencies are addressed within this educational track.""" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0001011
@@ -443,12 +444,33 @@ ontology:LP_0030091 rdf:type owl:Class ;
                     rdfs:label "Bildungsgangniveau (SH)"@de .
 
 
+###  https://w3id.org/lehrplan/ontology/LP_0030267
+ontology:LP_0030267 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000111 ;
+                    rdfs:label "Allgemeinbildende Schulart"@de ;
+                    skos:definition "Eine allgemeinbildende Schulart ist eine Schulart, deren Bildungsauftrag vorrangig auf die Vermittlung einer allgemeinen, nicht berufsbezogenen Bildung ausgerichtet ist und auf weiterführende Schul- oder Bildungsabschlüsse vorbereitet."@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0030319
+ontology:LP_0030319 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000111 ;
+                    rdfs:label "Berufsbildende Schulart"@de ;
+                    skos:definition "Eine berufsbildende Schulart ist eine Schulart, deren Bildungsauftrag schwerpunktmäßig auf die berufliche Bildung und Qualifizierung ausgerichtet ist und die auf die Aufnahme, Ausübung oder Höherqualifizierung in beruflichen Tätigkeiten vorbereitet."@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0030320
+ontology:LP_0030320 rdf:type owl:Class ;
+                    rdfs:subClassOf ontology:LP_0000111 ;
+                    rdfs:label "Förderschulart"@de ;
+                    skos:definition "Die Förderschulart ist eine Schulart für Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf, die durch spezielle pädagogische, therapeutische und organisatorische Maßnahmen eine individuelle Förderung gewährleisten."@de .
+
+
 ###  https://w3id.org/lehrplan/ontology/LP_0030361
 ontology:LP_0030361 rdf:type owl:Class ;
                     rdfs:subClassOf ontology:LP_0000028 ;
-                    rdfs:comment """Das “Grundschulniveau” ist ein “Bildungsgangniveau”, welches das Niveau einer Schülerin oder eines  Schülers im Primarbereich beschreibt. 
-Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen im Primarbereich behandelt werden.""" ;
-                    rdfs:label "Grundschulniveau"@de .
+                    rdfs:label "Grundschulniveau"@de ;
+                    skos:definition """Das “Grundschulniveau” ist ein “Bildungsgangniveau”, welches das Niveau einer Schülerin oder eines  Schülers im Primarbereich beschreibt. 
+Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen im Primarbereich behandelt werden.""" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030366
@@ -831,8 +853,8 @@ ontology:LP_0000034 rdf:type owl:NamedIndividual ,
                                         ontology:LP_2000008 ,
                                         ontology:LP_2000009 ,
                                         ontology:LP_2000010 ;
-                    rdfs:comment "Bezeichnet das Niveau, das an Gesamt-, Regel-, Sekundar-, u.ä. Schulen sowie Gymnasien bzgl. der Klassenstufen kleiner 11 gilt und das einem gymnasialen Bildungsgang entspricht. D.h. die Schülerinnen und Schüler verfolgen einen Bildungsgang, der zum Abitur führt, sind aber noch nicht in der gymnasialen Oberstufe (Klassenstufe 11/12/13)." ;
-                    rdfs:label "Erweitertes Anforderungsniveau (HB)"@de .
+                    rdfs:label "Erweitertes Anforderungsniveau (HB)"@de ;
+                    skos:definition "Bezeichnet das Niveau, das an Gesamt-, Regel-, Sekundar-, u.ä. Schulen sowie Gymnasien bzgl. der Klassenstufen kleiner 11 gilt und das einem gymnasialen Bildungsgang entspricht. D.h. die Schülerinnen und Schüler verfolgen einen Bildungsgang, der zum Abitur führt, sind aber noch nicht in der gymnasialen Oberstufe (Klassenstufe 11/12/13)." .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000035
@@ -980,7 +1002,7 @@ ontology:LP_0000102 rdf:type owl:NamedIndividual ,
                              ontology:LP_0001011 ;
                     ontology:LP_0000026 ontology:LP_2000005 ,
                                         ontology:LP_2000006 ;
-                    rdfs:label "Orientierungsstufeniveau (MV)"@de .
+                    rdfs:label "Orientierungsstufenniveau (MV)"@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000103
@@ -1157,8 +1179,8 @@ ontology:LP_0000260 rdf:type owl:NamedIndividual ,
                              ontology:LP_0001028 ;
                     ontology:LP_0000026 ontology:LP_2000009 ,
                                         ontology:LP_2000010 ;
-                    rdfs:comment "gilt für die Jahrgangsstufen 9-10" ;
-                    rdfs:label "A Kurs (SL)"@de .
+                    rdfs:label "A Kurs (SL)"@de ;
+                    skos:definition "gilt für die Jahrgangsstufen 9-10" .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000264
@@ -1310,6 +1332,7 @@ ontology:LP_0000310 rdf:type owl:NamedIndividual ,
                     ontology:LP_0000026 ontology:LP_2000009 ,
                                         ontology:LP_2000010 ;
                     rdfs:label "Hauptschulabschlussbezogener Kurs (TH)"@de ;
+                    skos:altLabel "Anspruchsebene I (TH)"@de ;
                     skos:editorialNote "gilt für die Jahrgangsstufen 9-10" .
 
 
@@ -1320,7 +1343,32 @@ ontology:LP_0000311 rdf:type owl:NamedIndividual ,
                     ontology:LP_0000026 ontology:LP_2000009 ,
                                         ontology:LP_2000010 ;
                     rdfs:label "Realschulabschlussbezogener Kurs (TH)"@de ;
+                    skos:altLabel "Anspruchsebene II (TH)"@de ;
                     skos:editorialNote "gilt für die Jahrgangsstufen 9-10" .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0000558
+ontology:LP_0000558 rdf:type owl:NamedIndividual ,
+                             ontology:LP_0030361 ;
+                    rdfs:label "Grundschulniveau (Bista)"@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0000559
+ontology:LP_0000559 rdf:type owl:NamedIndividual ,
+                             ontology:LP_0000834 ;
+                    rdfs:label "Hauptschulniveau (Bista)"@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0000560
+ontology:LP_0000560 rdf:type owl:NamedIndividual ,
+                             ontology:LP_0000832 ;
+                    rdfs:label "Realschulniveau (Bista)"@de .
+
+
+###  https://w3id.org/lehrplan/ontology/LP_0000561
+ontology:LP_0000561 rdf:type owl:NamedIndividual ,
+                             ontology:LP_0000835 ;
+                    rdfs:label "Gymnasialniveau Sek II (Bista)"@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0000583
@@ -1727,7 +1775,8 @@ ontology:LP_0030359 rdf:type owl:NamedIndividual ,
                              ontology:LP_0000069 ,
                              ontology:LP_0001038 ;
                     rdfs:label "Gymnasialniveau Sek I (TH)"@de ;
-                    skos:altLabel "Niveau für den Erwerb der allgemeinen Hochschulreife Sek I (TH)"@de .
+                    skos:altLabel "Anspruchsebene III (TH)"@de ,
+                                  "Niveau für den Erwerb der allgemeinen Hochschulreife Sek I (TH)"@de .
 
 
 ###  https://w3id.org/lehrplan/ontology/LP_0030360
@@ -2279,7 +2328,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BB_0000001
 :BB_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :BB_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -2307,7 +2357,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BB_0000002
 :BB_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s07> ;
             skos:topConceptOf :BB_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2331,7 +2382,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BB_0000003
 :BB_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :BB_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2363,7 +2415,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BB_0000004
 :BB_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :BB_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2394,7 +2447,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BE_0000001
 :BE_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :BE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -2428,7 +2482,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BE_0000002
 :BE_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s09> ;
             skos:topConceptOf :BE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -2480,7 +2535,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BE_0000003
 :BE_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s10> ;
             skos:topConceptOf :BE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2516,7 +2572,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BE_0000004
 :BE_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :BE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2551,7 +2608,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BW_0000001
 :BW_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :BW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -2566,7 +2624,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BW_0000002
 :BW_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s09> ;
             skos:topConceptOf :BW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2589,7 +2648,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BW_0000003
 :BW_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s04> ;
             skos:topConceptOf :BW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2606,7 +2666,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BW_0000004
 :BW_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s03> ;
             skos:topConceptOf :BW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2623,7 +2684,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BW_0000005
 :BW_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:topConceptOf :BW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
                                 ontology:LP_2000006 ,
@@ -2640,7 +2702,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BW_0000006
 :BW_0000006 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :BW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2668,7 +2731,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000001
 :BY_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -2683,7 +2747,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000002
 :BY_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s03> ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2702,7 +2767,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000003
 :BY_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ,
+                     ontology:LP_0030319 ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000026 ontology:LP_2000006 ,
                                 ontology:LP_2000007 ,
@@ -2718,7 +2785,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000004
 :BY_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s04> ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2735,7 +2803,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000005
 :BY_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2756,7 +2825,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000006
 :BY_0000006 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ,
+                     ontology:LP_0030319 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s13> ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000029 ontology:LP_3000051 ;
@@ -2766,7 +2837,9 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000007
 :BY_0000007 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ,
+                     ontology:LP_0030319 ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000029 ontology:LP_3000051 ;
             rdfs:label "Berufsoberschule"@de .
@@ -2775,7 +2848,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000008
 :BY_0000008 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s11> ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000029 ontology:LP_3000051 ;
@@ -2785,7 +2859,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000009
 :BY_0000009 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s12> ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000029 ontology:LP_3000051 ;
@@ -2795,7 +2870,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000010
 :BY_0000010 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000029 ontology:LP_3000051 ;
             rdfs:label "Fachakademie"@de .
@@ -2804,7 +2880,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000011
 :BY_0000011 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000029 ontology:LP_3000051 ;
             rdfs:label "Fachschule"@de .
@@ -2813,7 +2890,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/BY_0000012
 :BY_0000012 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030320 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s06> ;
             skos:topConceptOf :BY_0000000 ;
             ontology:LP_0000029 ontology:LP_3000051 ;
@@ -2830,7 +2908,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HB_0000001
 :HB_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :HB_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -2845,7 +2924,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HB_0000002
 :HB_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
             skos:topConceptOf :HB_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
                                 ontology:LP_2000006 ,
@@ -2861,7 +2941,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HB_0000003
 :HB_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s07> ;
             skos:topConceptOf :HB_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2884,7 +2965,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HB_0000004
 :HB_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :HB_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2912,7 +2994,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HE_0000001
 :HE_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :HE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -2927,7 +3010,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HE_0000002
 :HE_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s03> ;
             skos:topConceptOf :HE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2944,7 +3028,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HE_0000003
 :HE_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s03> ;
             skos:topConceptOf :HE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2962,7 +3047,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HE_0000004
 :HE_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:closeMatch <https://w3id.org/kim/schularten/s03> ,
                             <https://w3id.org/kim/schularten/s04> ;
             skos:topConceptOf :HE_0000000 ;
@@ -2981,7 +3067,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HE_0000005
 :HE_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s04> ;
             skos:topConceptOf :HE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -2998,7 +3085,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HE_0000006
 :HE_0000006 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :HE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3021,7 +3109,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HE_0000007
 :HE_0000007 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :HE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3044,7 +3133,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HE_0000008
 :HE_0000008 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :HE_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3072,7 +3162,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HH_0000001
 :HH_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :HH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3087,7 +3178,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HH_0000002
 :HH_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:topConceptOf :HH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
                                 ontology:LP_2000006 ,
@@ -3111,7 +3203,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/HH_0000003
 :HH_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :HH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3139,7 +3232,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/MV_0000001
 :MV_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :MV_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3154,7 +3248,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/MV_0000002
 :MV_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:topConceptOf :MV_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
                                 ontology:LP_2000006 ,
@@ -3172,7 +3267,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/MV_0000003
 :MV_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :MV_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3196,7 +3292,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/MV_0000004
 :MV_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :MV_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3220,7 +3317,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/MV_0000005
 :MV_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :MV_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3249,7 +3347,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NI_0000001
 :NI_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :NI_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3264,7 +3363,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NI_0000002
 :NI_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s03> ;
             skos:topConceptOf :NI_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3282,7 +3382,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NI_0000003
 :NI_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s04> ;
             skos:topConceptOf :NI_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3299,7 +3400,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NI_0000004
 :NI_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s07> ;
             skos:topConceptOf :NI_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3316,7 +3418,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NI_0000005
 :NI_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :NI_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3339,7 +3442,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NI_0000006
 :NI_0000006 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :NI_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3362,7 +3466,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NI_0000007
 :NI_0000007 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :NI_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3390,7 +3495,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NW_0000001
 :NW_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :NW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3405,7 +3511,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NW_0000002
 :NW_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s03> ;
             skos:topConceptOf :NW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3423,7 +3530,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NW_0000003
 :NW_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s04> ;
             skos:topConceptOf :NW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3440,7 +3548,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NW_0000004
 :NW_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s10> ;
             skos:topConceptOf :NW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3458,7 +3567,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NW_0000005
 :NW_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :NW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3480,7 +3590,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/NW_0000006
 :NW_0000006 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :NW_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3508,7 +3619,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/RP_0000001
 :RP_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :RP_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3523,7 +3635,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/RP_0000002
 :RP_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :RP_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3546,7 +3659,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/RP_0000003
 :RP_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s04> ;
             skos:topConceptOf :RP_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3565,7 +3679,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/RP_0000004
 :RP_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :RP_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3583,6 +3698,16 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
             rdfs:label "Gymnasium"@de .
 
 
+###  https://w3id.org/schulart/RP_0000005
+:RP_0000005 rdf:type owl:NamedIndividual ,
+                     skos:Concept ,
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
+            skos:topConceptOf :RP_0000000 ;
+            ontology:LP_0000029 ontology:LP_3000046 ;
+            rdfs:label "Berufsbildende Schule"@de .
+
+
 ###  https://w3id.org/schulart/SH_0000000
 :SH_0000000 rdf:type owl:NamedIndividual ,
                      skos:ConceptScheme ;
@@ -3593,7 +3718,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SH_0000001
 :SH_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :SH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3608,7 +3734,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SH_0000002
 :SH_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s09> ;
             skos:topConceptOf :SH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3632,7 +3759,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SH_0000003
 :SH_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :SH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3661,7 +3789,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SL_0000001
 :SL_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :SL_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3676,7 +3805,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SL_0000002
 :SL_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s09> ;
             skos:topConceptOf :SL_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3700,7 +3830,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SL_0000003
 :SL_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :SL_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3721,7 +3852,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SL_0000004
 :SL_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:topConceptOf :SL_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
                                 ontology:LP_2000006 ,
@@ -3736,7 +3868,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SL_0000005
 :SL_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:topConceptOf :SL_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
                                 ontology:LP_2000002 ,
@@ -3765,7 +3898,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SN_0000001
 :SN_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :SN_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3780,7 +3914,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SN_0000002
 :SN_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s09> ;
             skos:topConceptOf :SN_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3809,7 +3944,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SN_0000003
 :SN_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s07> ;
             skos:topConceptOf :SN_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3828,7 +3964,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SN_0000004
 :SN_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s07> ;
             skos:topConceptOf :SN_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3852,7 +3989,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SN_0000005
 :SN_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :SN_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3873,10 +4011,76 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/SN_0000006
 :SN_0000006 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:topConceptOf :SN_0000000 ;
             ontology:LP_0000029 ontology:LP_3000047 ;
             rdfs:label "Klinik- und Krankenhausschule"@de .
+
+
+###  https://w3id.org/schulart/SN_0000007
+:SN_0000007 rdf:type owl:NamedIndividual ,
+                     skos:Concept ,
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030320 ;
+            skos:exactMatch :SN_0000007 ;
+            skos:topConceptOf :SN_0000000 ;
+            ontology:LP_0000029 ontology:LP_3000047 ;
+            rdfs:label "Förderschule"@de .
+
+
+###  https://w3id.org/schulart/SN_0000008
+:SN_0000008 rdf:type owl:NamedIndividual ,
+                     skos:Concept ,
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
+            skos:exactMatch :SN_0000008 ;
+            skos:topConceptOf :SN_0000000 ;
+            ontology:LP_0000029 ontology:LP_3000047 ;
+            rdfs:label "Berufliches Gymnasium"@de .
+
+
+###  https://w3id.org/schulart/SN_0000009
+:SN_0000009 rdf:type owl:NamedIndividual ,
+                     skos:Concept ,
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
+            skos:exactMatch :SN_0000009 ;
+            skos:topConceptOf :SN_0000000 ;
+            ontology:LP_0000029 ontology:LP_3000047 ;
+            rdfs:label "Berufsschule"@de .
+
+
+###  https://w3id.org/schulart/SN_0000010
+:SN_0000010 rdf:type owl:NamedIndividual ,
+                     skos:Concept ,
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
+            skos:exactMatch :SN_0000010 ;
+            skos:topConceptOf :SN_0000000 ;
+            ontology:LP_0000029 ontology:LP_3000047 ;
+            rdfs:label "Berufsfachschule"@de .
+
+
+###  https://w3id.org/schulart/SN_0000011
+:SN_0000011 rdf:type owl:NamedIndividual ,
+                     skos:Concept ,
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
+            skos:exactMatch :SN_0000011 ;
+            skos:topConceptOf :SN_0000000 ;
+            ontology:LP_0000029 ontology:LP_3000047 ;
+            rdfs:label "Fachoberschule"@de .
+
+
+###  https://w3id.org/schulart/SN_0000012
+:SN_0000012 rdf:type owl:NamedIndividual ,
+                     skos:Concept ,
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030319 ;
+            skos:topConceptOf :SN_0000000 ;
+            ontology:LP_0000029 ontology:LP_3000047 ;
+            rdfs:label "Fachschule"@de .
 
 
 ###  https://w3id.org/schulart/ST_0000000
@@ -3889,7 +4093,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/ST_0000001
 :ST_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :ST_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -3904,7 +4109,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/ST_0000002
 :ST_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s10> ;
             skos:topConceptOf :ST_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3923,7 +4129,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/ST_0000003
 :ST_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s09> ;
             skos:topConceptOf :ST_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3947,7 +4154,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/ST_0000004
 :ST_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :ST_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3971,7 +4179,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/ST_0000005
 :ST_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :ST_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -3995,7 +4204,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/ST_0000006
 :ST_0000006 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :ST_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -4023,7 +4233,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/TH_0000001
 :TH_0000001 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s02> ;
             skos:topConceptOf :TH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -4038,7 +4249,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/TH_0000002
 :TH_0000002 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s09> ;
             skos:topConceptOf :TH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000001 ,
@@ -4067,7 +4279,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/TH_0000003
 :TH_0000003 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:topConceptOf :TH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
                                 ontology:LP_2000006 ,
@@ -4085,7 +4298,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/TH_0000004
 :TH_0000004 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :TH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -4109,7 +4323,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/TH_0000005
 :TH_0000005 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s05> ;
             skos:topConceptOf :TH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,
@@ -4133,7 +4348,8 @@ ontology:LP_3000057 rdf:type owl:NamedIndividual ;
 ###  https://w3id.org/schulart/TH_0000006
 :TH_0000006 rdf:type owl:NamedIndividual ,
                      skos:Concept ,
-                     ontology:LP_0000111 ;
+                     ontology:LP_0000111 ,
+                     ontology:LP_0030267 ;
             skos:exactMatch <https://w3id.org/kim/schularten/s08> ;
             skos:topConceptOf :TH_0000000 ;
             ontology:LP_0000026 ontology:LP_2000005 ,

@@ -1,9 +1,15 @@
 URI	SCHULART	Type	Top Konzept	Bundesland	 exact	Bildungsgangniveau	Jahrgangsstufen/Schulstufen	NOTIZEN
 ID	AL rdfs:label@de	TYPE SPLIT=,	I skos:topConceptOf	I von Bundesland	I skos:exactMatch	I hat Bildungsgangniveau SPLIT=,	I hat Jahrgangsstufe SPLIT=,	A skos:editorialNote
 https://w3id.org/schulart/SN_0000000	Schularten (Sachsen)	skos:ConceptScheme		Sachsen				
-https://w3id.org/schulart/SN_0000001	Grundschule	Schulart,skos:Concept	Schularten (Sachsen)	Sachsen	Grundschule (KIM-Schulart)	Grundschulniveau (SN)	jg1,jg2,jg3,jg4	
-https://w3id.org/schulart/SN_0000002	Gemeinschaftsschule	Schulart,skos:Concept	Schularten (Sachsen)	Sachsen	Gemeinschaftsschule (KIM-Schulart)	Grundschulniveau (SN),Oberschulniveau (SN),Hauptschulbildungsgangniveau (SN),Realschulbildungsgangniveau (SN),Gymnasialniveau Sek I (SN),Gymnasialniveau Sek II (SN)	jg1,jg2,jg3,jg4,jg5,jg6,jg7,jg8,jg9,jg10,jg11,jg12,jg13	
-https://w3id.org/schulart/SN_0000003	Oberschule	Schulart,skos:Concept	Schularten (Sachsen)	Sachsen	Oberschule (KIM-Schulart)	Oberschulniveau (SN),Hauptschulbildungsgangniveau (SN),Realschulbildungsgangniveau (SN)	jg5,jg6,jg7,jg8,jg9,jg10	
-https://w3id.org/schulart/SN_0000004	Oberschule+	Schulart,skos:Concept	Schularten (Sachsen)	Sachsen	Oberschule (KIM-Schulart)	Grundschulniveau (SN),Oberschulniveau (SN),Hauptschulbildungsgangniveau (SN),Realschulbildungsgangniveau (SN)	jg1,jg2,jg3,jg4,jg5,jg6,jg7,jg8,jg9,jg10	
-https://w3id.org/schulart/SN_0000005	Gymnasium	Schulart,skos:Concept	Schularten (Sachsen)	Sachsen	Gymnasium (KIM-Schulart)	Gymnasialniveau Sek I (SN),Gymnasialniveau Sek II (SN)	jg5,jg6,jg7,jg8,jg9,jg10,jg11,jg12,jg13	
-https://w3id.org/schulart/SN_0000006	Klinik- und Krankenhausschule	Schulart,skos:Concept	Schularten (Sachsen)	Sachsen				
+https://w3id.org/schulart/SN_0000001	Grundschule	Schulart,skos:Concept,Allgemeinbildende Schulart	Schularten (Sachsen)	Sachsen	Grundschule (KIM-Schulart)	Grundschulniveau (SN)	jg1,jg2,jg3,jg4	
+https://w3id.org/schulart/SN_0000002	Gemeinschaftsschule	Schulart,skos:Concept,Allgemeinbildende Schulart	Schularten (Sachsen)	Sachsen	Gemeinschaftsschule (KIM-Schulart)	Grundschulniveau (SN),Oberschulniveau (SN),Hauptschulbildungsgangniveau (SN),Realschulbildungsgangniveau (SN),Gymnasialniveau Sek I (SN),Gymnasialniveau Sek II (SN)	jg1,jg2,jg3,jg4,jg5,jg6,jg7,jg8,jg9,jg10,jg11,jg12,jg13	
+https://w3id.org/schulart/SN_0000003	Oberschule	Schulart,skos:Concept,Allgemeinbildende Schulart	Schularten (Sachsen)	Sachsen	Oberschule (KIM-Schulart)	Oberschulniveau (SN),Hauptschulbildungsgangniveau (SN),Realschulbildungsgangniveau (SN)	jg5,jg6,jg7,jg8,jg9,jg10	
+https://w3id.org/schulart/SN_0000004	Oberschule+	Schulart,skos:Concept,Allgemeinbildende Schulart	Schularten (Sachsen)	Sachsen	Oberschule (KIM-Schulart)	Grundschulniveau (SN),Oberschulniveau (SN),Hauptschulbildungsgangniveau (SN),Realschulbildungsgangniveau (SN)	jg1,jg2,jg3,jg4,jg5,jg6,jg7,jg8,jg9,jg10	
+https://w3id.org/schulart/SN_0000005	Gymnasium	Schulart,skos:Concept,Allgemeinbildende Schulart	Schularten (Sachsen)	Sachsen	Gymnasium (KIM-Schulart)	Gymnasialniveau Sek I (SN),Gymnasialniveau Sek II (SN)	jg5,jg6,jg7,jg8,jg9,jg10,jg11,jg12,jg13	
+https://w3id.org/schulart/SN_0000006	Klinik- und Krankenhausschule	Schulart,skos:Concept,Allgemeinbildende Schulart	Schularten (Sachsen)	Sachsen				
+https://w3id.org/schulart/SN_0000007	Förderschule	Schulart,skos:Concept,Förderschulart	Schularten (Sachsen)	Sachsen	Förderschule			
+https://w3id.org/schulart/SN_0000008	Berufliches Gymnasium	Schulart,skos:Concept,Berufsbildende Schulart	Schularten (Sachsen)	Sachsen	Berufliches Gymnasium			
+https://w3id.org/schulart/SN_0000009	Berufsschule	Schulart,skos:Concept,Berufsbildende Schulart	Schularten (Sachsen)	Sachsen	Berufsschule			
+https://w3id.org/schulart/SN_0000010	Berufsfachschule	Schulart,skos:Concept,Berufsbildende Schulart	Schularten (Sachsen)	Sachsen	Berufsfachschule			
+https://w3id.org/schulart/SN_0000011	Fachoberschule	Schulart,skos:Concept,Berufsbildende Schulart	Schularten (Sachsen)	Sachsen	Fachoberschule			
+https://w3id.org/schulart/SN_0000012	Fachschule	Schulart,skos:Concept,Berufsbildende Schulart	Schularten (Sachsen)	Sachsen				

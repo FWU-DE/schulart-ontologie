@@ -7,8 +7,8 @@ Prefix(rdfs:=<http://www.w3.org/2000/01/rdf-schema#>)
 
 
 Ontology(<https://w3id.org/schulart/sa/imports/lp_import.owl>
-<https://w3id.org/schulart/sa/releases/2026-01-26/imports/lp_import.owl>
-Annotation(owl:versionInfo "2026-01-26")
+<https://w3id.org/schulart/sa/releases/2026-12-08/imports/lp_import.owl>
+Annotation(owl:versionInfo "2026-12-08")
 
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0000009>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0000028>))
@@ -37,6 +37,9 @@ Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030041>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030053>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030080>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030091>))
+Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030267>))
+Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030319>))
+Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030320>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030361>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030366>))
 Declaration(Class(<https://w3id.org/lehrplan/ontology/LP_0030378>))
@@ -109,6 +112,10 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000299>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000309>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000310>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000311>))
+Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000558>))
+Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000559>))
+Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000560>))
+Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000561>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000583>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000584>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_0000585>))
@@ -227,6 +234,7 @@ Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_3000056>))
 Declaration(NamedIndividual(<https://w3id.org/lehrplan/ontology/LP_3000057>))
 Declaration(AnnotationProperty(<http://purl.org/dc/terms/identifier>))
 Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#altLabel>))
+Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#definition>))
 Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#editorialNote>))
 Declaration(AnnotationProperty(<http://www.w3.org/2004/02/skos/core#example>))
 
@@ -259,59 +267,59 @@ ObjectPropertyRange(<https://w3id.org/lehrplan/ontology/LP_0000833> <https://w3i
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000009> (class level)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000009> "A \"Jahrgangsstufe\" is an \"Information Content Entity\".
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000009> "Jahrgangsstufe"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000009> "class level"@en)
+AnnotationAssertion(rdfs:seeAlso <https://w3id.org/lehrplan/ontology/LP_0000009> <https://de.wikipedia.org/wiki/Jahrgangsstufe>)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000009> "Klassenstufe"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000009> "A \"Jahrgangsstufe\" is an \"Information Content Entity\".
 It encompasses all classes and courses in which learners progress together through a specific stage of their educational journey.
 A \"Jahrgangsstufe\" refers to a systematic grouping of learners and indicates the phase of their educational path, defining the competencies and learning content intended for them.
 Upon completion of a school year, learners transition to the next \"Jahrgangsstufe\".
 In curricula, the \"Jahrgangsstufe\" serves as an organizational element that structures teaching content in an age-appropriate manner.
 Depending on the type of school and the federal state, \"Jahrgangsstufen\" may be referred to differently (e.g., \"Klassenstufen\") or grouped together, such as in the form of double year groups."@en)
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000009> "Eine “Jahrgangsstufe” ist eine “Informationseinheit”.
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000009> "Eine “Jahrgangsstufe” ist eine “Informationseinheit”.
 Sie umfasst die Gesamtheit der Klassen und Kurse, in denen Lernende gemeinsam einen bestimmten Abschnitt ihrer schulischen Laufbahn durchlaufen.
 Eine Jahrgangsstufe bezeichnet eine systematische Einteilung der Lernenden und gibt an, in welcher Phase ihres Bildungswegs sie sich befinden und legt die für sie vorgesehenen Kompetenzen und Lerninhalte fest. Nach Abschluss eines Schuljahres erfolgt der Übergang in die nächste Jahrgangsstufe.
 In den Lehrplänen dient die Jahrgangsstufe als organisatorisches Element, das den Unterrichtsinhalt altersgerecht strukturiert. Je nach Schulart und Bundesland können Jahrgangsstufen unterschiedlich benannt werden, wie zum Beispiel “Klassenstufen”, oder zusammengefasst werden, beispielsweise in Form von Doppeljahrgangsstufen."@de)
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000009> "Jahrgangsstufe"@de)
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000009> "class level"@en)
-AnnotationAssertion(rdfs:seeAlso <https://w3id.org/lehrplan/ontology/LP_0000009> <https://de.wikipedia.org/wiki/Jahrgangsstufe>)
-AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000009> "Klassenstufe"@de)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000028> (Bildungsgangniveau)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000028> "Das “Bildungsgangniveau” ist ein “Niveau”, das die Anforderungen innerhalb eines “Bildungsgangs” beschreibt und dabei den Unterschied in den Leistungsniveaus zwischen verschiedenen Bildungsgängen kennzeichnet.
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000028> "Bildungsgangniveau"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000028> "educational track level"@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000028> "Das “Bildungsgangniveau” ist ein “Niveau”, das die Anforderungen innerhalb eines “Bildungsgangs” beschreibt und dabei den Unterschied in den Leistungsniveaus zwischen verschiedenen Bildungsgängen kennzeichnet.
 Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden. 
 In der Ontologie wird unterschieden zwischen dem “Hauptschulniveau”, dem “Realschulniveau”, dem “Gymnasialniveau Sek I” und dem “Gymnasialniveau Sek II”.
 Diese entsprechen den grundlegenden, mittleren und erweiterten Anforderungen, die in einigen Lehrplänen der Sekundarstufe I zur Kategorisierung von Kompetenzspezifikationen verwendet werden.
 Während das „Fachniveau Sek II“ die spezifischen Anforderungen in einem einzelnen Fach innerhalb des Gymnasialen Bildungsganges der Sekundarstufe II beschreibt, bezieht sich das „Bildungsgangniveau“ auf das Niveau eines gesamten Bildungsgangs, der auf einen bestimmten Abschluss abzielt."@de)
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000028> "The \"Bildungsgangniveau\" is a \"Niveau\" that describes the requirements within an \"Bildungsgang\" and characterizes the differences in performance levels between various educational tracks.
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000028> "The \"Bildungsgangniveau\" is a \"Niveau\" that describes the requirements within an \"Bildungsgang\" and characterizes the differences in performance levels between various educational tracks.
 It describes the depth and level of demand with which learning content and competencies are addressed within this educational track.
 In the ontology, a distinction is made between \"Hauptschulniveau\", \"Realschulniveau\", \"Gymnasialniveau Sek I\", and \"Gymnasialniveau Sek II\".
 These correspond to the basic, intermediate, and advanced requirements used in some lower secondary curricula to categorize competences.
 While the \"Fachniveau Sek II\" describes the specific requirements in a single subject within the upper secondary level of the Gymnasium track, the \"Bildungsgangniveau\" refers to the level of an entire educational track aimed at a specific qualification."@en)
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000028> "Bildungsgangniveau"@de)
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000028> "educational track level"@en)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000069> (Gymnasialniveau Sek I)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000069> "Das \"Gymnasialniveau Sek I” ist ein “Bildungsgangniveau”, welches das Niveau des \"gymnasialen Bildungsgangs\" im Sekundarbereich I beschreibt und somit meistens die Jahrgangsstufen 5-10 umfasst.
-Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."@de)
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000069> "The \"Gymnasialniveau Sek I\" is a \"Bildungsgangniveau\" that describes the level of the “Gymnasialer Bildungsgang” in lower secondary education, usually covering grades 5 to 10.
-It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000069> "Gymnasialniveau Sek I"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000069> "Das \"Gymnasialniveau Sek I” ist ein “Bildungsgangniveau”, welches das Niveau des \"gymnasialen Bildungsgangs\" im Sekundarbereich I beschreibt und somit meistens die Jahrgangsstufen 5-10 umfasst.
+Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000069> "The \"Gymnasialniveau Sek I\" is a \"Bildungsgangniveau\" that describes the level of the “Gymnasialer Bildungsgang” in lower secondary education, usually covering grades 5 to 10.
+It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000069> <https://w3id.org/lehrplan/ontology/LP_0000028>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000111> (school type)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000111> "A \"Schulart\" is a “information content entity”.
-It is a form of school characterized by specific features that define its organizational structure, pedagogical orientation, duration of the educational stage, and the intended school-leaving qualifications.
-Depending on the education system and the federal state, it may include different names and concepts such as Grundschule, Gymnasium, Realschule, Hauptschule, Gesamtschule, vocational school (\"Berufsschule\"), or special needs school (\"Förderschule\").
-In everyday language, \"Schulart\" and \"Schulform\" are often used synonymously."@en)
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000111> "Eine “Schulart” ist eine “Informationseinheit”.
-Sie beschreibt eine durch bestimmte Merkmale gekennzeichnete Form der Schule, die deren organisatorische Struktur, pädagogische Ausrichtung, die Dauer des Bildungsgangabschnitts sowie die angestrebten Schulabschlüsse festlegt. Sie kann je nach Bildungssystem und Bundesland unterschiedliche Bezeichnungen und Konzepte umfassen, wie Grundschule, Gymnasium, Realschule, Hauptschule, Gesamtschule, Berufsschule oder Förderschule.
-Im allgemeinen Sprachgebrauch werden “Schulart” und \"Schulform\" synonym verwendet."@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000111> "Schulart"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000111> "school type"@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000111> "type of school"@en)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000111> "Schulform"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000111> "Schultyp"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000111> "A \"Schulart\" is a “information content entity”.
+It is a form of school characterized by specific features that define its organizational structure, pedagogical orientation, duration of the educational stage, and the intended school-leaving qualifications.
+Depending on the education system and the federal state, it may include different names and concepts such as Grundschule, Gymnasium, Realschule, Hauptschule, Gesamtschule, vocational school (\"Berufsschule\"), or special needs school (\"Förderschule\").
+In everyday language, \"Schulart\" and \"Schulform\" are often used synonymously."@en)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000111> "Eine “Schulart” ist eine “Informationseinheit”.
+Sie beschreibt eine durch bestimmte Merkmale gekennzeichnete Form der Schule, die deren organisatorische Struktur, pädagogische Ausrichtung, die Dauer des Bildungsgangabschnitts sowie die angestrebten Schulabschlüsse festlegt. Sie kann je nach Bildungssystem und Bundesland unterschiedliche Bezeichnungen und Konzepte umfassen, wie Grundschule, Gymnasium, Realschule, Hauptschule, Gesamtschule, Berufsschule oder Förderschule.
+Im allgemeinen Sprachgebrauch werden “Schulart” und \"Schulform\" synonym verwendet."@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#example> <https://w3id.org/lehrplan/ontology/LP_0000111> "Die Schulform einer Schule kann sich ändern. Deshalb werden die Schulformen als \"Kategorie\" der Funktionen einer Schule definiert. So  ist es möglich, dass einer konkreten Schule mehrere Schulformen zugeordnet werden können, und sodass jede Schulform an einen Zeitpunkt geknüpft werden kann.
 
 https://www.echo-online.de/lokales/kreis-gross-gerau/landkreis-gross-gerau/aenderung-der-schulform-war-ueberfaellig-4054079
@@ -339,71 +347,71 @@ Bsp:
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000572> (Bildungsgangniveau (BE))
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000572> "Ein Lehrplanelement von Berlin mit dem ein zu erreichender Abschluss in Verbindung mit den Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüfung zu Niveaustufe und Jahrgangsstufe."@de)
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000572> "Ein Lehrplanelement von Berlin/Brandenburg mit dem ein zu erreichender Abschluss in Verbindung mit den Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüfung zu Niveaustufe und Jahrgangsstufe."@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000572> "Bildungsgangniveau (BE)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000572> "Ein Lehrplanelement von Berlin mit dem ein zu erreichender Abschluss in Verbindung mit den Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüfung zu Niveaustufe und Jahrgangsstufe."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000572> "Ein Lehrplanelement von Berlin/Brandenburg mit dem ein zu erreichender Abschluss in Verbindung mit den Niveaustufe und Jahrgangsstufe zum Ausdruck gebracht wird. Unterklassen entprechen den konkreten Abschlussniveaus. Deren Instanzen enthalten die Verknüfung zu Niveaustufe und Jahrgangsstufe."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000572> <https://w3id.org/lehrplan/ontology/LP_0000028>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000573> (BOA Niveau)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000573> "Abschluss Niveau, das zum berufsorientierenden Abschluss befähigt."@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000573> "BOA Niveau"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000573> "Abschluss Niveau, das zum berufsorientierenden Abschluss befähigt."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000573> <https://w3id.org/lehrplan/ontology/LP_0000572>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000574> (BBR Niveau)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000574> "Abschluss Niveau, das zur Berufsbildungsreife befähigt."@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000574> "BBR Niveau"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000574> "Abschluss Niveau, das zur Berufsbildungsreife befähigt."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000574> <https://w3id.org/lehrplan/ontology/LP_0000572>)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000574> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000834> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000575> (EBBR Niveau)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000575> "Abschluss Niveau, dass zur erweiterten Berufsbildungsreife befähigt"@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000575> "EBBR Niveau"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000575> "Abschluss Niveau, dass zur erweiterten Berufsbildungsreife befähigt"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000575> <https://w3id.org/lehrplan/ontology/LP_0000572>)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000575> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000834> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000576> (MSA Niveau)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000576> "Abschluss Niveau, das zum mittlereren Schulabschluss befähigt."@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000576> "MSA Niveau"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000576> "Abschluss Niveau, das zum mittlereren Schulabschluss befähigt."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000576> <https://w3id.org/lehrplan/ontology/LP_0000572>)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000576> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000832> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000577> (Gymnasialniveau Sek I (BE))
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000577> "Abschluss Niveau, das zum Übergang in die 2-jährige Qualifikationsphase (Abitur) befähigt."@de)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000577> "Gymnasialniveau Sek I (BE)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000577> "Abschluss Niveau, das zum Übergang in die 2-jährige Qualifikationsphase (Abitur) befähigt."@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000577> <https://w3id.org/lehrplan/ontology/LP_0000572>)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000577> ObjectIntersectionOf(<https://w3id.org/lehrplan/ontology/LP_0000069> ObjectHasValue(<https://w3id.org/lehrplan/ontology/LP_0000029> <https://w3id.org/lehrplan/ontology/LP_3000048>)))
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000832> (Realschulniveau)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000832> "Das “Realschulniveu” ist ein “Bildungsgangniveau”, welches das Niveau des
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000832> "Realschulniveau"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000832> "Das “Realschulniveu” ist ein “Bildungsgangniveau”, welches das Niveau des
 \"Realschulbildungsgangs\" beschreibt. 
 Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."@de)
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000832> "The \"Realschulniveau\" is a \"Bildungsgangniveau\" that describes the level of the “Realschulbildungsgang”.
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000832> "The \"Realschulniveau\" is a \"Bildungsgangniveau\" that describes the level of the “Realschulbildungsgang”.
 It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."@en)
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000832> "Realschulniveau"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000832> <https://w3id.org/lehrplan/ontology/LP_0000028>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000834> (Hauptschulniveau)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000834> "Das “Hauptschulniveu” ist ein “Bildungsgangniveau”, welches das Niveau des \"Hauptschulbildungsgangs\" beschreibt. 
-Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."@de)
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000834> "The \"Hauptschulniveau\" is a \"Bildungsgangniveau\" that describes the level of the “Hauptschulbildungsgang”.
-It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."@en)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000834> "Hauptschulniveau"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000834> "Das “Hauptschulniveu” ist ein “Bildungsgangniveau”, welches das Niveau des \"Hauptschulbildungsgangs\" beschreibt. 
+Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000834> "The \"Hauptschulniveau\" is a \"Bildungsgangniveau\" that describes the level of the “Hauptschulbildungsgang”.
+It describes the depth and level of demand with which learning content and competencies are addressed within this educational track."@en)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000834> <https://w3id.org/lehrplan/ontology/LP_0000028>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0000835> (Gymnasialniveau Sek II)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000835> "Das “Gymnasialniveau Sek II” ist ein “Bildungsgangniveau”, welches das Niveau des \"gymnasialen Bildungsgangs\" im Sekundarbereich II beschreibt und somit meistens die Jahrgangsstufen 11-13 umfasst.
-Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."@de)
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000835> "The \"Gymnasialniveau Sek II\" is a \"Bildungsgangniveau\" that describes the level of the “Gymnasialer Bildungsgangs” in upper secondary education, usually covering grades 11 to 13.
-It describes the depth and level of demand with which learning content and competencies are addressed within this educational track.")
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000835> "Gymnasialniveau Sek II"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000835> "Das “Gymnasialniveau Sek II” ist ein “Bildungsgangniveau”, welches das Niveau des \"gymnasialen Bildungsgangs\" im Sekundarbereich II beschreibt und somit meistens die Jahrgangsstufen 11-13 umfasst.
+Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen innerhalb dieses Bildungsgangs behandelt werden."@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000835> "The \"Gymnasialniveau Sek II\" is a \"Bildungsgangniveau\" that describes the level of the “Gymnasialer Bildungsgangs” in upper secondary education, usually covering grades 11 to 13.
+It describes the depth and level of demand with which learning content and competencies are addressed within this educational track.")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0000835> <https://w3id.org/lehrplan/ontology/LP_0000028>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0001011> (Bildungsgangniveau (MV))
@@ -476,11 +484,29 @@ SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030080> <https://w3id.org/leh
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030091> "Bildungsgangniveau (SH)"@de)
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030091> <https://w3id.org/lehrplan/ontology/LP_0000028>)
 
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030267> (Allgemeinbildende Schulart)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030267> "Allgemeinbildende Schulart"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030267> "Eine allgemeinbildende Schulart ist eine Schulart, deren Bildungsauftrag vorrangig auf die Vermittlung einer allgemeinen, nicht berufsbezogenen Bildung ausgerichtet ist und auf weiterführende Schul- oder Bildungsabschlüsse vorbereitet."@de)
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030267> <https://w3id.org/lehrplan/ontology/LP_0000111>)
+
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030319> (Berufsbildende Schulart)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030319> "Berufsbildende Schulart"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030319> "Eine berufsbildende Schulart ist eine Schulart, deren Bildungsauftrag schwerpunktmäßig auf die berufliche Bildung und Qualifizierung ausgerichtet ist und die auf die Aufnahme, Ausübung oder Höherqualifizierung in beruflichen Tätigkeiten vorbereitet."@de)
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030319> <https://w3id.org/lehrplan/ontology/LP_0000111>)
+
+# Class: <https://w3id.org/lehrplan/ontology/LP_0030320> (Förderschulart)
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030320> "Förderschulart"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030320> "Die Förderschulart ist eine Schulart für Schülerinnen und Schüler mit festgestelltem sonderpädagogischem Förderbedarf, die durch spezielle pädagogische, therapeutische und organisatorische Maßnahmen eine individuelle Förderung gewährleisten."@de)
+SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030320> <https://w3id.org/lehrplan/ontology/LP_0000111>)
+
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030361> (Grundschulniveau)
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0030361> "Das “Grundschulniveau” ist ein “Bildungsgangniveau”, welches das Niveau einer Schülerin oder eines  Schülers im Primarbereich beschreibt. 
-Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen im Primarbereich behandelt werden.")
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030361> "Grundschulniveau"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0030361> "Das “Grundschulniveau” ist ein “Bildungsgangniveau”, welches das Niveau einer Schülerin oder eines  Schülers im Primarbereich beschreibt. 
+Es beschreibt in welcher Tiefe und mit welchem Anspruch die Lerninhalte und Kompetenzen im Primarbereich behandelt werden.")
 SubClassOf(<https://w3id.org/lehrplan/ontology/LP_0030361> <https://w3id.org/lehrplan/ontology/LP_0000028>)
 
 # Class: <https://w3id.org/lehrplan/ontology/LP_0030366> (Bildungsgangniveau (BB))
@@ -575,8 +601,8 @@ ObjectPropertyAssertion(<https://w3id.org/lehrplan/ontology/LP_0000026> <https:/
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000034> (Erweitertes Anforderungsniveau (HB))
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000034> "Bezeichnet das Niveau, das an Gesamt-, Regel-, Sekundar-, u.ä. Schulen sowie Gymnasien bzgl. der Klassenstufen kleiner 11 gilt und das einem gymnasialen Bildungsgang entspricht. D.h. die Schülerinnen und Schüler verfolgen einen Bildungsgang, der zum Abitur führt, sind aber noch nicht in der gymnasialen Oberstufe (Klassenstufe 11/12/13).")
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000034> "Erweitertes Anforderungsniveau (HB)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000034> "Bezeichnet das Niveau, das an Gesamt-, Regel-, Sekundar-, u.ä. Schulen sowie Gymnasien bzgl. der Klassenstufen kleiner 11 gilt und das einem gymnasialen Bildungsgang entspricht. D.h. die Schülerinnen und Schüler verfolgen einen Bildungsgang, der zum Abitur führt, sind aber noch nicht in der gymnasialen Oberstufe (Klassenstufe 11/12/13).")
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000069> <https://w3id.org/lehrplan/ontology/LP_0000034>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000832> <https://w3id.org/lehrplan/ontology/LP_0000034>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001105> <https://w3id.org/lehrplan/ontology/LP_0000034>)
@@ -707,9 +733,9 @@ AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000832> <https://w3id.org/lehrplan/ontology/LP_0000101>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001011> <https://w3id.org/lehrplan/ontology/LP_0000101>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_0000102> (Orientierungsstufeniveau (MV))
+# Individual: <https://w3id.org/lehrplan/ontology/LP_0000102> (Orientierungsstufenniveau (MV))
 
-AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000102> "Orientierungsstufeniveau (MV)"@de)
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000102> "Orientierungsstufenniveau (MV)"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000069> <https://w3id.org/lehrplan/ontology/LP_0000102>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000832> <https://w3id.org/lehrplan/ontology/LP_0000102>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000834> <https://w3id.org/lehrplan/ontology/LP_0000102>)
@@ -865,8 +891,8 @@ ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0030091> <https://w3id.org
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000260> (A Kurs (SL))
 
-AnnotationAssertion(rdfs:comment <https://w3id.org/lehrplan/ontology/LP_0000260> "gilt für die Jahrgangsstufen 9-10")
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000260> "A Kurs (SL)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#definition> <https://w3id.org/lehrplan/ontology/LP_0000260> "gilt für die Jahrgangsstufen 9-10")
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000069> <https://w3id.org/lehrplan/ontology/LP_0000260>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001028> <https://w3id.org/lehrplan/ontology/LP_0000260>)
 ObjectPropertyAssertion(<https://w3id.org/lehrplan/ontology/LP_0000026> <https://w3id.org/lehrplan/ontology/LP_0000260> <https://w3id.org/lehrplan/ontology/LP_2000009>)
@@ -1004,6 +1030,7 @@ ObjectPropertyAssertion(<https://w3id.org/lehrplan/ontology/LP_0000026> <https:/
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000310> (Hauptschulabschlussbezogener Kurs (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000310> "Hauptschulabschlussbezogener Kurs (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000310> "Anspruchsebene I (TH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000310> "gilt für die Jahrgangsstufen 9-10")
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000834> <https://w3id.org/lehrplan/ontology/LP_0000310>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001038> <https://w3id.org/lehrplan/ontology/LP_0000310>)
@@ -1013,11 +1040,32 @@ ObjectPropertyAssertion(<https://w3id.org/lehrplan/ontology/LP_0000026> <https:/
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000311> (Realschulabschlussbezogener Kurs (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000311> "Realschulabschlussbezogener Kurs (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0000311> "Anspruchsebene II (TH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#editorialNote> <https://w3id.org/lehrplan/ontology/LP_0000311> "gilt für die Jahrgangsstufen 9-10")
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000832> <https://w3id.org/lehrplan/ontology/LP_0000311>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001038> <https://w3id.org/lehrplan/ontology/LP_0000311>)
 ObjectPropertyAssertion(<https://w3id.org/lehrplan/ontology/LP_0000026> <https://w3id.org/lehrplan/ontology/LP_0000311> <https://w3id.org/lehrplan/ontology/LP_2000009>)
 ObjectPropertyAssertion(<https://w3id.org/lehrplan/ontology/LP_0000026> <https://w3id.org/lehrplan/ontology/LP_0000311> <https://w3id.org/lehrplan/ontology/LP_2000010>)
+
+# Individual: <https://w3id.org/lehrplan/ontology/LP_0000558> (Grundschulniveau (Bista))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000558> "Grundschulniveau (Bista)"@de)
+ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0030361> <https://w3id.org/lehrplan/ontology/LP_0000558>)
+
+# Individual: <https://w3id.org/lehrplan/ontology/LP_0000559> (Hauptschulniveau (Bista))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000559> "Hauptschulniveau (Bista)"@de)
+ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000834> <https://w3id.org/lehrplan/ontology/LP_0000559>)
+
+# Individual: <https://w3id.org/lehrplan/ontology/LP_0000560> (Realschulniveau (Bista))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000560> "Realschulniveau (Bista)"@de)
+ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000832> <https://w3id.org/lehrplan/ontology/LP_0000560>)
+
+# Individual: <https://w3id.org/lehrplan/ontology/LP_0000561> (Gymnasialniveau Sek II (Bista))
+
+AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0000561> "Gymnasialniveau Sek II (Bista)"@de)
+ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000835> <https://w3id.org/lehrplan/ontology/LP_0000561>)
 
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0000583> (BOA A)
 
@@ -1374,6 +1422,7 @@ ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001038> <https://w3id.org
 # Individual: <https://w3id.org/lehrplan/ontology/LP_0030359> (Gymnasialniveau Sek I (TH))
 
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_0030359> "Gymnasialniveau Sek I (TH)"@de)
+AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030359> "Anspruchsebene III (TH)"@de)
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_0030359> "Niveau für den Erwerb der allgemeinen Hochschulreife Sek I (TH)"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000069> <https://w3id.org/lehrplan/ontology/LP_0030359>)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0001038> <https://w3id.org/lehrplan/ontology/LP_0030359>)
@@ -1700,7 +1749,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000006> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000006> "6.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000006>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000007> (class level 7)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000007> (Jahrgangsstufe 7)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000007> "7"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000007> "Jahrgangsstufe 7"@de)
@@ -1724,7 +1773,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000009> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000009> "9.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000009>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000010> (Jahrgangsstufe 10)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000010> (class level 10)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000010> "10"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000010> "Jahrgangsstufe 10"@de)
@@ -1732,7 +1781,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000010> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000010> "10.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000010>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000011> (Jahrgangsstufe 11)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000011> (class level 11)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000011> "11"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000011> "Jahrgangsstufe 11"@de)
@@ -1740,7 +1789,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000011> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000011> "11.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000011>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000012> (class level 12)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000012> (Jahrgangsstufe 12)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000012> "12"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000012> "Jahrgangsstufe 12"@de)
@@ -1748,7 +1797,7 @@ AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000012> "
 AnnotationAssertion(<http://www.w3.org/2004/02/skos/core#altLabel> <https://w3id.org/lehrplan/ontology/LP_2000012> "12.Klasse"@de)
 ClassAssertion(<https://w3id.org/lehrplan/ontology/LP_0000009> <https://w3id.org/lehrplan/ontology/LP_2000012>)
 
-# Individual: <https://w3id.org/lehrplan/ontology/LP_2000013> (class level 13)
+# Individual: <https://w3id.org/lehrplan/ontology/LP_2000013> (Jahrgangsstufe 13)
 
 AnnotationAssertion(<http://purl.org/dc/terms/identifier> <https://w3id.org/lehrplan/ontology/LP_2000013> "13"^^xsd:integer)
 AnnotationAssertion(rdfs:label <https://w3id.org/lehrplan/ontology/LP_2000013> "Jahrgangsstufe 13"@de)
