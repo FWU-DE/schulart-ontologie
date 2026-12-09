@@ -26,8 +26,8 @@
                               dcterms:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
                               dcterms:title "Schulart Ontology" ;
                               doap:repository <https://github.com/FWU-DE/schulart-ontologie> ;
-                              owl:priorVersion <https://w3id.org/schulart/> ;
-                              owl:versionInfo "2026-12-08" .
+                              owl:priorVersion <https://w3id.org/schulart/1.0.1> ;
+                              owl:versionInfo "1.0.2" .
 
 #################################################################
 #    Annotation properties
