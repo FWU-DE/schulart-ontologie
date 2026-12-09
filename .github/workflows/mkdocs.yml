@@ -4,55 +4,39 @@ on:
   push:
     branches:
     - main
+    tags:
+    - '*.*.*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-pages
+  cancel-in-progress: true
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
       with:
         ref: main
-        path: main
-    - name: Build HTML for main
-      run: |
-           wget -O widoco.jar https://github.com/dgarijo/Widoco/releases/download/v1.4.25/widoco-1.4.25-jar-with-dependencies_JDK-11.jar
-           mkdir public
+        fetch-depth: 0
 
-           java -jar widoco.jar -ontFile main/sa.ttl -outFolder public -uniteSections -includeAnnotationProperties -lang en-de  -getOntologyMetadata -noPlaceHolderText -rewriteAll -webVowl
-           ls public
-           echo -e "\n img { max-width:1000px }" >> public/doc/resources/extra.css
-           cat public/doc/resources/extra.css
-           
-           cp public/doc/index-en.html public/doc/index.html
-           cp -r public/doc 1.0.1
-           cp -r public/doc/* public/
-           mv 1.0.1 public/
-
-           pip install mkdocs
-           cd main
-           mkdocs build -f mkdocs.yaml
-
-           cd ..
-           mkdir public/docs
-           cp -r main/site/* public/docs/
-
-
-
-    - uses: actions/checkout@v3
+    - uses: actions/setup-java@v4
       with:
-        ref: 1.0.0
-        path: 1.0.0
-    - name: Build HTML for 1.0.0
-      run: |
-           mkdir public/1.0.0
-           java -jar widoco.jar -ontFile 1.0.0/sa.ttl -outFolder public/1.0.0  -uniteSections -includeAnnotationProperties -lang en-de  -getOntologyMetadata -noPlaceHolderText -rewriteAll -webVowl
-           ls public/1.0.0/
-           mv public/1.0.0/doc/* public/1.0.0/
-           cp public/1.0.0/index-en.html public/1.0.0/index.html
+        distribution: temurin
+        java-version: '17'
 
+    - name: Build HTML for main and all release tags
+      run: |
+           wget -q -O widoco.jar https://github.com/dgarijo/Widoco/releases/download/v1.4.25/widoco-1.4.25-jar-with-dependencies_JDK-11.jar
+           bash .github/scripts/build-pages.sh
 
     - name: Deploy to GitHub Pages
       if: success()
-      uses: crazy-max/ghaction-github-pages@v3
+      uses: crazy-max/ghaction-github-pages@v4
       with:
         target_branch: gh-pages
         build_dir: public/
