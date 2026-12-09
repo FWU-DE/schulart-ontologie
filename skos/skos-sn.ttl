@@ -3,7 +3,7 @@
 
 <https://w3id.org/schulart/SN_0000011>
         a                  skos:Concept ;
-        skos:exactMatch    <https://w3id.org/schulart/SN_0000011> ;
+        skos:exactMatch    <https://w3id.org/kim/schularten/s13> ;
         skos:prefLabel     "Fachoberschule"@de ;
         skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
 
@@ -18,13 +18,13 @@
 
 <https://w3id.org/schulart/SN_0000007>
         a                  skos:Concept ;
-        skos:exactMatch    <https://w3id.org/schulart/SN_0000007> ;
+        skos:exactMatch    <https://w3id.org/kim/schularten/s06> ;
         skos:prefLabel     "Förderschule"@de ;
         skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
 
 <https://w3id.org/schulart/SN_0000010>
         a                  skos:Concept ;
-        skos:exactMatch    <https://w3id.org/schulart/SN_0000010> ;
+        skos:exactMatch    <https://w3id.org/kim/schularten/s11> ;
         skos:prefLabel     "Berufsfachschule"@de ;
         skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
 
@@ -84,7 +84,7 @@
 
 <https://w3id.org/schulart/SN_0000009>
         a                  skos:Concept ;
-        skos:exactMatch    <https://w3id.org/schulart/SN_0000009> ;
+        skos:exactMatch    <https://w3id.org/kim/schularten/s12> ;
         skos:prefLabel     "Berufsschule"@de ;
         skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
 
@@ -104,6 +104,6 @@
 
 <https://w3id.org/schulart/SN_0000008>
         a                  skos:Concept ;
-        skos:exactMatch    <https://w3id.org/schulart/SN_0000008> ;
+        skos:exactMatch    <https://w3id.org/kim/schularten/s14> ;
         skos:prefLabel     "Berufliches Gymnasium"@de ;
         skos:topConceptOf  <https://w3id.org/schulart/SN_0000000> .
